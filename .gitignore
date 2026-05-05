@@ -1,0 +1,46 @@
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.pid
+
+# 本地分析、备份、固件、反编译和构建产物。
+/analysis/
+/backups/
+/build/
+/downloads/
+/external/
+/pulled_apks/
+/dex_strings/
+
+# 第三方/导出的大文件或受版权约束的材料。
+/app.min.js
+*.apk
+*.apks
+*.aab
+*.jar
+*.zip
+*.dmg
+*.img
+*.bin
+*.elf
+*.so
+*.dex
+*.vdex
+*.odex
+
+# 本地签名材料。构建脚本会按需生成 debug keystore。
+/tools/debug.keystore
+/tools/bin/
+
+# Python/Java/C/C++ 临时产物。
+__pycache__/
+*.py[cod]
+*.class
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+Module.symvers
+modules.order

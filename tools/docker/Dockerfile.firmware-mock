@@ -1,0 +1,5 @@
+FROM python:3.12-alpine
+
+WORKDIR /work
+
+CMD ["python3", "tools/kvm_mux_mock.py", "--self-test"]

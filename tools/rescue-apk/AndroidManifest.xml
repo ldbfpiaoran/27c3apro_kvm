@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.codex.logitechrescue">
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34" />
+    <application
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:label="Codex USB Rescue"
+        android:resizeableActivity="true"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Codex USB Rescue">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

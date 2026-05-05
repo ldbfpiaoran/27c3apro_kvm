@@ -1,0 +1,19 @@
+FROM python:3.12-slim-bookworm
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+      bzip2 \
+      binutils \
+      ca-certificates \
+      e2fsprogs \
+      erofs-utils \
+      file \
+      nodejs \
+      unzip \
+      xz-utils \
+      zip \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /work
+
+CMD ["python3", "tools/kvm_mux_mock.py", "--self-test"]

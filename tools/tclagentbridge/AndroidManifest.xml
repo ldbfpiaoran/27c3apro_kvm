@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.codex.tclagentbridge">
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34" />
+    <application
+        android:debuggable="true"
+        android:label="TclAgentBridge"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+        <uses-library android:name="rtk-framework" android:required="false" />
+        <receiver
+            android:name=".TclAgentBridgeReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.codex.tclagentbridge.RUN" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

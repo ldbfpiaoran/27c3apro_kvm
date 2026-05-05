@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.codex.typecinstrument"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34" />
+
+    <instrumentation
+        android:name=".RtkTypecInstrumentation"
+        android:targetPackage="com.realtek.tv"
+        android:label="Rtk TypeC instrumentation"
+        android:functionalTest="true"
+        android:handleProfiling="false" />
+
+    <application android:debuggable="true" android:extractNativeLibs="false" />
+</manifest>

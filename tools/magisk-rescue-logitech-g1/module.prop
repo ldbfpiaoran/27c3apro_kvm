@@ -1,0 +1,6 @@
+id=codex_logitech_g1_rescue
+name=Codex Logitech g1 Rescue
+version=1.0
+versionCode=1
+author=Codex
+description=Disable Codex Logitech g1 service and restore USB ADB recovery path.
